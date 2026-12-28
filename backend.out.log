@@ -1,0 +1,16 @@
+InvestIQ API  ->  http://127.0.0.1:8010
+Interactive docs  ->  http://127.0.0.1:8010/docs
+INFO:     127.0.0.1:63515 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63515 - "GET /api/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59141 - "GET /api/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54110 - "GET /api/me HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64547 - "GET /api/learning/topics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64548 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64549 - "GET /api/risk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51098 - "GET /api/learning/topics HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64551 - "GET /api/insights/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64550 - "GET /api/recommendations?limit=5 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51099 - "GET /api/portfolio HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65076 - "GET /api/risk HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51108 - "GET /api/insights/health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55042 - "GET /api/recommendations?limit=5 HTTP/1.1" 200 OK
